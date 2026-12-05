@@ -3,7 +3,8 @@
 Colab notebooks for the 45 PyTorch problems on [mlcode](https://mlcode.tech).
 
 PyTorch has no WebAssembly build, so these problems cannot run in the browser.
-Colab already has torch installed and a GPU attached, so they run there instead.
+Colab provides Python with torch installed, so they run there without a local
+Python installation.
 
 | Problem | Open |
 | --- | --- |
