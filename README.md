@@ -6,6 +6,9 @@ PyTorch has no WebAssembly build, so these problems cannot run in the browser.
 Colab provides Python with torch installed, so they run there without a local
 Python installation.
 
+A CPU runtime is enough. If Colab cannot allocate a runtime, save a copy in
+Drive and see [connection help](https://mlcode.tech/guide#colab-connection).
+
 | Problem | Open |
 | --- | --- |
 | AdamW as a torch Optimizer | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ArneshBanerjee/mlcode-notebooks/blob/main/torch-adamw-from-scratch.ipynb) |
